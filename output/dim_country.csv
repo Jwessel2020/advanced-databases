@@ -1,0 +1,218 @@
+country_code,country_name,wb_region_code,income_group_code,who_region_code
+ABW,Aruba,LAC,HIC,AMR
+AFG,Afghanistan,MENA,LIC,EMR
+AGO,Angola,SSA,LMC,AFR
+ALB,Albania,ECA,UMC,EUR
+AND,Andorra,ECA,HIC,EUR
+ARE,United Arab Emirates,MENA,HIC,EMR
+ARG,Argentina,LAC,UMC,AMR
+ARM,Armenia,ECA,UMC,EUR
+ASM,American Samoa,EAP,HIC,WPR
+ATG,Antigua and Barbuda,LAC,HIC,AMR
+AUS,Australia,EAP,HIC,WPR
+AUT,Austria,ECA,HIC,EUR
+AZE,Azerbaijan,ECA,UMC,EUR
+BDI,Burundi,SSA,LIC,AFR
+BEL,Belgium,ECA,HIC,EUR
+BEN,Benin,SSA,LMC,AFR
+BFA,Burkina Faso,SSA,LIC,AFR
+BGD,Bangladesh,SAS,LMC,SEAR
+BGR,Bulgaria,ECA,HIC,EUR
+BHR,Bahrain,MENA,HIC,EMR
+BHS,"Bahamas, The",LAC,HIC,AMR
+BIH,Bosnia and Herzegovina,ECA,UMC,EUR
+BLR,Belarus,ECA,UMC,EUR
+BLZ,Belize,LAC,UMC,AMR
+BMU,Bermuda,NAC,HIC,AMR
+BOL,Bolivia,LAC,LMC,AMR
+BRA,Brazil,LAC,UMC,AMR
+BRB,Barbados,LAC,HIC,AMR
+BRN,Brunei Darussalam,EAP,HIC,WPR
+BTN,Bhutan,SAS,LMC,SEAR
+BWA,Botswana,SSA,UMC,AFR
+CAF,Central African Republic,SSA,LIC,AFR
+CAN,Canada,NAC,HIC,AMR
+CHE,Switzerland,ECA,HIC,EUR
+CHI,Channel Islands,ECA,HIC,
+CHL,Chile,LAC,HIC,AMR
+CHN,China,EAP,UMC,WPR
+CIV,Côte d'Ivoire,SSA,LMC,AFR
+CMR,Cameroon,SSA,LMC,AFR
+COD,"Congo, Dem. Rep.",SSA,LIC,AFR
+COG,"Congo, Rep.",SSA,LMC,AFR
+COL,Colombia,LAC,UMC,AMR
+COM,Comoros,SSA,LMC,AFR
+CPV,Cabo Verde,SSA,UMC,AFR
+CRI,Costa Rica,LAC,HIC,AMR
+CUB,Cuba,LAC,UMC,AMR
+CUW,Curaçao,LAC,HIC,AMR
+CYM,Cayman Islands,LAC,HIC,AMR
+CYP,Cyprus,ECA,HIC,EUR
+CZE,Czechia,ECA,HIC,EUR
+DEU,Germany,ECA,HIC,EUR
+DJI,Djibouti,MENA,LMC,EMR
+DMA,Dominica,LAC,UMC,AMR
+DNK,Denmark,ECA,HIC,EUR
+DOM,Dominican Republic,LAC,UMC,AMR
+DZA,Algeria,MENA,UMC,AFR
+ECU,Ecuador,LAC,UMC,AMR
+EGY,"Egypt, Arab Rep.",MENA,LMC,EMR
+ERI,Eritrea,SSA,LIC,AFR
+ESP,Spain,ECA,HIC,EUR
+EST,Estonia,ECA,HIC,EUR
+ETH,Ethiopia,SSA,,AFR
+FIN,Finland,ECA,HIC,EUR
+FJI,Fiji,EAP,UMC,WPR
+FRA,France,ECA,HIC,EUR
+FRO,Faroe Islands,ECA,HIC,EUR
+FSM,"Micronesia, Fed. Sts.",EAP,LMC,WPR
+GAB,Gabon,SSA,UMC,AFR
+GBR,United Kingdom,ECA,HIC,EUR
+GEO,Georgia,ECA,UMC,EUR
+GHA,Ghana,SSA,LMC,AFR
+GIB,Gibraltar,ECA,HIC,EUR
+GIN,Guinea,SSA,LMC,AFR
+GMB,"Gambia, The",SSA,LIC,AFR
+GNB,Guinea-Bissau,SSA,LIC,AFR
+GNQ,Equatorial Guinea,SSA,UMC,AFR
+GRC,Greece,ECA,HIC,EUR
+GRD,Grenada,LAC,UMC,AMR
+GRL,Greenland,ECA,HIC,EUR
+GTM,Guatemala,LAC,UMC,AMR
+GUM,Guam,EAP,HIC,WPR
+GUY,Guyana,LAC,HIC,AMR
+HKG,"Hong Kong SAR, China",EAP,HIC,
+HND,Honduras,LAC,LMC,AMR
+HRV,Croatia,ECA,HIC,EUR
+HTI,Haiti,LAC,LMC,AMR
+HUN,Hungary,ECA,HIC,EUR
+IDN,Indonesia,EAP,UMC,WPR
+IMN,Isle of Man,ECA,HIC,EUR
+IND,India,SAS,LMC,SEAR
+IRL,Ireland,ECA,HIC,EUR
+IRN,"Iran, Islamic Rep.",MENA,UMC,EMR
+IRQ,Iraq,MENA,UMC,EMR
+ISL,Iceland,ECA,HIC,EUR
+ISR,Israel,MENA,HIC,EUR
+ITA,Italy,ECA,HIC,EUR
+JAM,Jamaica,LAC,UMC,AMR
+JOR,Jordan,MENA,LMC,EMR
+JPN,Japan,EAP,HIC,WPR
+KAZ,Kazakhstan,ECA,UMC,EUR
+KEN,Kenya,SSA,LMC,AFR
+KGZ,Kyrgyz Republic,ECA,LMC,EUR
+KHM,Cambodia,EAP,LMC,WPR
+KIR,Kiribati,EAP,LMC,WPR
+KNA,St. Kitts and Nevis,LAC,HIC,AMR
+KOR,"Korea, Rep.",EAP,HIC,WPR
+KWT,Kuwait,MENA,HIC,EMR
+LAO,Lao PDR,EAP,LMC,WPR
+LBN,Lebanon,MENA,LMC,EMR
+LBR,Liberia,SSA,LIC,AFR
+LBY,Libya,MENA,UMC,EMR
+LCA,St. Lucia,LAC,UMC,AMR
+LIE,Liechtenstein,ECA,HIC,EUR
+LKA,Sri Lanka,SAS,LMC,SEAR
+LSO,Lesotho,SSA,LMC,AFR
+LTU,Lithuania,ECA,HIC,EUR
+LUX,Luxembourg,ECA,HIC,EUR
+LVA,Latvia,ECA,HIC,EUR
+MAC,"Macao SAR, China",EAP,HIC,
+MAF,St. Martin (French part),LAC,HIC,
+MAR,Morocco,MENA,LMC,EMR
+MCO,Monaco,ECA,HIC,EUR
+MDA,Moldova,ECA,UMC,EUR
+MDG,Madagascar,SSA,LIC,AFR
+MDV,Maldives,SAS,UMC,SEAR
+MEX,Mexico,LAC,UMC,AMR
+MHL,Marshall Islands,EAP,UMC,WPR
+MKD,North Macedonia,ECA,UMC,EUR
+MLI,Mali,SSA,LIC,AFR
+MLT,Malta,MENA,HIC,EUR
+MMR,Myanmar,EAP,LMC,SEAR
+MNE,Montenegro,ECA,UMC,EUR
+MNG,Mongolia,EAP,UMC,WPR
+MNP,Northern Mariana Islands,EAP,HIC,WPR
+MOZ,Mozambique,SSA,LIC,AFR
+MRT,Mauritania,SSA,LMC,AFR
+MUS,Mauritius,SSA,UMC,AFR
+MWI,Malawi,SSA,LIC,AFR
+MYS,Malaysia,EAP,UMC,WPR
+NAM,Namibia,SSA,LMC,AFR
+NCL,New Caledonia,EAP,HIC,WPR
+NER,Niger,SSA,LIC,AFR
+NGA,Nigeria,SSA,LMC,AFR
+NIC,Nicaragua,LAC,LMC,AMR
+NLD,Netherlands,ECA,HIC,EUR
+NOR,Norway,ECA,HIC,EUR
+NPL,Nepal,SAS,LMC,SEAR
+NRU,Nauru,EAP,HIC,WPR
+NZL,New Zealand,EAP,HIC,WPR
+OMN,Oman,MENA,HIC,EMR
+PAK,Pakistan,MENA,LMC,EMR
+PAN,Panama,LAC,HIC,AMR
+PER,Peru,LAC,UMC,AMR
+PHL,Philippines,EAP,LMC,WPR
+PLW,Palau,EAP,HIC,WPR
+PNG,Papua New Guinea,EAP,LMC,WPR
+POL,Poland,ECA,HIC,EUR
+PRI,Puerto Rico (US),LAC,HIC,AMR
+PRK,"Korea, Dem. People's Rep.",EAP,LIC,SEAR
+PRT,Portugal,ECA,HIC,EUR
+PRY,Paraguay,LAC,UMC,AMR
+PSE,West Bank and Gaza,MENA,LMC,EMR
+PYF,French Polynesia,EAP,HIC,WPR
+QAT,Qatar,MENA,HIC,EMR
+ROU,Romania,ECA,HIC,EUR
+RUS,Russian Federation,ECA,HIC,EUR
+RWA,Rwanda,SSA,LIC,AFR
+SAU,Saudi Arabia,MENA,HIC,EMR
+SDN,Sudan,SSA,LIC,EMR
+SEN,Senegal,SSA,LMC,AFR
+SGP,Singapore,EAP,HIC,WPR
+SLB,Solomon Islands,EAP,LMC,WPR
+SLE,Sierra Leone,SSA,LIC,AFR
+SLV,El Salvador,LAC,UMC,AMR
+SMR,San Marino,ECA,HIC,EUR
+SOM,"Somalia, Fed. Rep.",SSA,LIC,EMR
+SRB,Serbia,ECA,UMC,EUR
+SSD,South Sudan,SSA,LIC,AFR
+STP,São Tomé and Principe,SSA,LMC,AFR
+SUR,Suriname,LAC,UMC,AMR
+SVK,Slovak Republic,ECA,HIC,EUR
+SVN,Slovenia,ECA,HIC,EUR
+SWE,Sweden,ECA,HIC,EUR
+SWZ,Eswatini,SSA,LMC,AFR
+SXM,Sint Maarten (Dutch part),LAC,HIC,AMR
+SYC,Seychelles,SSA,HIC,AFR
+SYR,Syrian Arab Republic,MENA,LIC,EMR
+TCA,Turks and Caicos Islands,LAC,HIC,AMR
+TCD,Chad,SSA,LIC,AFR
+TGO,Togo,SSA,LIC,AFR
+THA,Thailand,EAP,UMC,SEAR
+TJK,Tajikistan,ECA,LMC,EUR
+TKM,Turkmenistan,ECA,UMC,EUR
+TLS,Timor-Leste,EAP,LMC,SEAR
+TON,Tonga,EAP,UMC,WPR
+TTO,Trinidad and Tobago,LAC,HIC,AMR
+TUN,Tunisia,MENA,LMC,EMR
+TUR,Türkiye,ECA,UMC,EUR
+TUV,Tuvalu,EAP,UMC,WPR
+TZA,Tanzania,SSA,LMC,AFR
+UGA,Uganda,SSA,LIC,AFR
+UKR,Ukraine,ECA,UMC,EUR
+URY,Uruguay,LAC,HIC,AMR
+USA,United States,NAC,HIC,AMR
+UZB,Uzbekistan,ECA,LMC,EUR
+VCT,St. Vincent and the Grenadines,LAC,UMC,AMR
+VEN,"Venezuela, RB",LAC,,AMR
+VGB,British Virgin Islands,LAC,HIC,AMR
+VIR,Virgin Islands (US),LAC,HIC,AMR
+VNM,Viet Nam,EAP,LMC,WPR
+VUT,Vanuatu,EAP,LMC,WPR
+WSM,Samoa,EAP,UMC,WPR
+XKX,Kosovo,ECA,UMC,
+YEM,"Yemen, Rep.",MENA,LIC,EMR
+ZAF,South Africa,SSA,UMC,AFR
+ZMB,Zambia,SSA,LMC,AFR
+ZWE,Zimbabwe,SSA,LMC,AFR
